@@ -177,7 +177,7 @@ in
       kubectx
       jujutsu
       mariadb.client
-      postgresql_14
+      postgresql
       pass
       pkgconf
       ripgrep
