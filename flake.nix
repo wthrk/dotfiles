@@ -238,6 +238,7 @@
           pkgs.libssh2
           pkgs.openssl
           pkgs.zlib
+          pkgs.sqlite
         ]
         ++ pkgs.lib.optionals pkgs.stdenv.hostPlatform.isLinux [ pkgs.pcsclite ];
 
