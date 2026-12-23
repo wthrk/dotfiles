@@ -10,15 +10,20 @@ discovered_at = "2026-10-27T21:33:42Z"
 
 ["brew/azookey"]
 origin = "none"
-discovered_at = "2026-06-11T19:26:39Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["brew/bitwarden"]
 origin = "none"
-discovered_at = "2026-11-06T18:26:00Z"
+discovered_at = "2026-12-23T06:39:45Z"
+
+["brew/chatgpt"]
+origin = "none"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["brew/claude"]
-origin = "none"
-discovered_at = "2026-11-11T18:22:16Z"
+source = "https://claude.com/changelog"
+origin = "ai-discovered"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["brew/claude-code@latest"]
 source = "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
@@ -54,15 +59,24 @@ discovered_at = "2026-09-03T18:30:25Z"
 
 ["brew/kicad"]
 origin = "none"
-discovered_at = "2026-11-06T18:26:00Z"
+discovered_at = "2026-12-23T06:39:45Z"
+
+["brew/muse-code"]
+origin = "none"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["brew/notion"]
 origin = "none"
-discovered_at = "2026-11-11T18:22:16Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["brew/visual-studio-code"]
 origin = "none"
 discovered_at = "2026-09-03T18:30:25Z"
+
+["brew/xquartz"]
+source = "https://www.xquartz.org/"
+origin = "ai-discovered"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["brew/yubico-authenticator"]
 source = "https://github.com/Yubico/yubioath-flutter/releases"
@@ -71,20 +85,25 @@ discovered_at = "2026-06-17T19:50:01Z"
 
 ["brew/zed"]
 origin = "none"
-discovered_at = "2026-11-05T18:24:57Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/age"]
 origin = "none"
-discovered_at = "2026-09-03T18:30:25Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/android-tools"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/atuin"]
 source = "https://github.com/atuinsh/atuin/blob/main/CHANGELOG.md"
 origin = "ai-discovered"
 discovered_at = "2026-06-11T19:26:39Z"
+
+["nix/automake"]
+source = "https://www.gnu.org/software/automake/"
+origin = "ai-discovered"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/awscli2"]
 origin = "none"
@@ -97,7 +116,7 @@ discovered_at = "2026-10-27T21:33:42Z"
 
 ["nix/bitwarden-cli"]
 origin = "none"
-discovered_at = "2026-10-31T18:21:34Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/black"]
 origin = "none"
@@ -105,7 +124,7 @@ discovered_at = "2026-07-11T20:09:39Z"
 
 ["nix/bun"]
 origin = "none"
-discovered_at = "2026-11-03T18:23:16Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/cargo"]
 source = "https://github.com/rust-lang/cargo/blob/master/CHANGELOG.md"
@@ -114,11 +133,11 @@ discovered_at = "2026-06-11T19:26:39Z"
 
 ["nix/cargo-audit"]
 origin = "none"
-discovered_at = "2026-07-11T20:09:39Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/cargo-deny"]
 origin = "none"
-discovered_at = "2026-07-14T20:41:45Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/cargo-edit"]
 origin = "none"
@@ -126,12 +145,12 @@ discovered_at = "2026-11-03T18:23:16Z"
 
 ["nix/cargo-llvm-cov"]
 origin = "none"
-discovered_at = "2026-08-18T18:19:40Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/chromedriver"]
-source = "https://chromereleases.googleblog.com/"
+source = "https://chromereleases.googleblog.com/search"
 origin = "ai-discovered"
-discovered_at = "2026-09-11T18:34:33Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/clippy"]
 source = "https://github.com/rust-lang/rust-clippy/blob/master/CHANGELOG.md"
@@ -140,7 +159,7 @@ discovered_at = "2026-06-11T19:26:39Z"
 
 ["nix/cmake"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/colima"]
 origin = "none"
@@ -148,7 +167,7 @@ discovered_at = "2026-07-11T20:09:39Z"
 
 ["nix/composer"]
 origin = "none"
-discovered_at = "2026-11-07T18:22:47Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/coreutils"]
 source = "https://www.gnu.org/software/coreutils/"
@@ -183,7 +202,7 @@ discovered_at = "2026-10-31T18:21:34Z"
 
 ["nix/docker-compose"]
 origin = "none"
-discovered_at = "2026-11-04T18:24:02Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/docker-credential-helpers"]
 source = "https://github.com/docker/docker-credential-helpers/blob/main/README.md"
@@ -196,7 +215,7 @@ discovered_at = "2026-07-11T20:09:39Z"
 
 ["nix/eslint"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/eza"]
 origin = "none"
@@ -204,7 +223,7 @@ discovered_at = "2026-07-14T20:41:45Z"
 
 ["nix/fd"]
 origin = "none"
-discovered_at = "2026-11-07T18:22:47Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/ffmpeg"]
 origin = "none"
@@ -216,19 +235,19 @@ discovered_at = "2026-08-18T18:19:40Z"
 
 ["nix/fzf"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/gh"]
 origin = "none"
-discovered_at = "2026-10-29T18:30:44Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/git"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/glow"]
 origin = "none"
-discovered_at = "2026-08-16T18:17:45Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/go"]
 source = "https://go.dev/doc/devel/release#go1.25"
@@ -237,7 +256,7 @@ discovered_at = "2026-06-11T19:26:39Z"
 
 ["nix/golangci-lint"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/google-chrome"]
 source = "https://chromereleases.googleblog.com/2023/10/stable-channel-update-for-desktop.html"
@@ -259,11 +278,11 @@ discovered_at = "2026-07-11T20:09:39Z"
 
 ["nix/jujutsu"]
 origin = "none"
-discovered_at = "2026-11-07T18:22:47Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/kubectl"]
 origin = "none"
-discovered_at = "2026-11-01T18:22:10Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/mariadb-client"]
 source = "https://github.com/mariadb-corporation/mariadb-connector-c/releases"
@@ -272,7 +291,7 @@ discovered_at = "2026-06-28T19:23:59Z"
 
 ["nix/markdownlint-cli"]
 origin = "none"
-discovered_at = "2026-10-28T18:30:19Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/mas"]
 origin = "none"
@@ -285,11 +304,11 @@ discovered_at = "2026-10-27T21:33:42Z"
 
 ["nix/nix"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/nodejs"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/notion-app"]
 origin = "none"
@@ -297,7 +316,7 @@ discovered_at = "2026-07-15T20:33:09Z"
 
 ["nix/ocaml"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/opam"]
 source = "https://github.com/ocaml/opam/blob/master/CHANGES"
@@ -306,31 +325,36 @@ discovered_at = "2026-07-20T20:42:57Z"
 
 ["nix/php-with-extensions"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
+
+["nix/pkgconf-wrapper"]
+source = "https://github.com/pkgconf/pkgconf/blob/main/NEWS"
+origin = "ai-discovered"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/postgresql"]
 origin = "none"
-discovered_at = "2026-08-18T18:19:40Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/prettier"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/pyright"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/ripgrep"]
 origin = "none"
-discovered_at = "2026-07-20T20:42:57Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/ruby"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/ruff"]
 origin = "none"
-discovered_at = "2026-11-01T18:22:10Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/rust-analyzer"]
 source = "https://rust-analyzer.github.io/thisweek/2026/10/26/changelog-351.html"
@@ -353,8 +377,9 @@ origin = "ai-discovered"
 discovered_at = "2026-07-11T20:09:39Z"
 
 ["nix/skaffold"]
-origin = "none"
-discovered_at = "2026-07-02T20:03:35Z"
+source = "https://github.com/GoogleContainerTools/skaffold/blob/main/CHANGELOG.md"
+origin = "ai-discovered"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/slack"]
 origin = "none"
@@ -362,7 +387,7 @@ discovered_at = "2026-06-11T19:26:39Z"
 
 ["nix/sqlite-interactive"]
 origin = "none"
-discovered_at = "2026-07-11T20:09:39Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/stylua"]
 origin = "none"
@@ -370,15 +395,15 @@ discovered_at = "2026-10-27T21:33:42Z"
 
 ["nix/tart"]
 origin = "none"
-discovered_at = "2026-09-11T18:34:33Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/temurin-bin"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/tesseract"]
 origin = "none"
-discovered_at = "2026-08-12T18:31:14Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/texinfo-interactive"]
 origin = "none"
@@ -396,11 +421,11 @@ discovered_at = "2026-09-07T18:27:20Z"
 
 ["nix/uv"]
 origin = "none"
-discovered_at = "2026-10-28T18:30:19Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/vips"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/vscode"]
 source = "https://code.visualstudio.com/updates/v1_123"
@@ -414,7 +439,7 @@ discovered_at = "2026-06-11T19:26:39Z"
 
 ["nix/yt-dlp"]
 origin = "none"
-discovered_at = "2026-11-04T18:24:02Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/yubikey-manager"]
 origin = "none"
@@ -426,7 +451,7 @@ discovered_at = "2026-08-21T18:21:19Z"
 
 ["nix/zoxide"]
 origin = "none"
-discovered_at = "2026-07-08T20:19:09Z"
+discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/zsh"]
 source = "https://zsh.sourceforge.io/News/"

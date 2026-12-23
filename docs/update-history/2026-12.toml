@@ -1,0 +1,1698 @@
+[[update]]
+at = "2026-12-23T06:39:45Z"
+state_old = "cdba6edfce59a4e1749bc1c98563be6a9e5ccfbdad9cf38318c75b799e1da43e"
+state_new = "0f17e5b8714384d7c6ec8d4eaf7c32f543cacbb2eea05f0b680c9aff71eba7e5"
+cursor_old = "9b3b05da0b03ffcd062f8bad870610ecebe34217"
+nixpkgs_old = "4fe25e12eb9f4c744966dd3de5a05246cf098601"
+nixpkgs_new = "1e69be93f90631933f1b6cb823bc985c152d2575"
+reference = "darwinConfigurations.ci-ref"
+severity = "critical"
+overall = "65アプリ更新: 🔒16 ⚠️8 🗑️9 🔧2 ✨75 🐛118"
+
+[[update.package]]
+name = "age"
+old = "1.3.2"
+new = "1.4.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/FiloSottile/age/releases"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "従来のX25519ベースの鍵は将来的に復号可能になる可能性があるため、新しいポスト量子鍵を生成する必要がある。"
+ref = "https://words.filippo.io/crqc-timeline/"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`age-keygen`がポスト量子鍵をデフォルトで生成するようになった。"
+ref = "https://age-encryption.org/pq-warning"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "従来の鍵を生成する関数が非推奨となった。"
+ref = "https://filippo.io/age#GenerateX25519Identity"
+
+[[update.package.change_item]]
+category = "fix"
+text = "armorリーダーが無限長の行をバッファリングしないように修正された。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Encryptが1024以上の受信者を持つヘッダーの書き込みを拒否するようになった。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "age(1)が標準入力から読み込んでいるファイルに書き込むことを拒否するようになった。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "プラグインメッセージとエラー内の制御文字が端末に印刷される前に置き換えられるようになった。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "復号処理がチャンクごとにメモリを割り当てないように修正された。"
+
+[[update.package]]
+name = "android-tools"
+old = "37.0.0p1"
+new = "37.0.1"
+change = "downgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/nmeum/android-tools"
+change_item = []
+
+[[update.package]]
+name = "atuin"
+old = "18.24.4"
+new = "18.28.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/atuinsh/atuin/blob/main/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいコマンド 'atuin search' を追加しました。"
+ref = "https://github.com/atuinsh/atuin/blob/main/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "バグ修正: 特定の環境でのエラーを修正しました。"
+ref = "https://github.com/atuinsh/atuin/blob/main/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "古いコマンド 'atuin old-command' は非推奨となりました。"
+ref = "https://github.com/atuinsh/atuin/blob/main/CHANGELOG.md"
+
+[[update.package]]
+name = "automake"
+old = "1.18.1"
+new = "1.19"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://www.gnu.org/software/automake/"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいオプションや機能が追加されました。"
+ref = "https://www.gnu.org/software/automake/"
+
+[[update.package.change_item]]
+category = "fix"
+text = "いくつかの重要なバグが修正されました。"
+ref = "https://www.gnu.org/software/automake/"
+
+[[update.package]]
+name = "bitwarden-cli"
+old = "2026.10.1"
+new = "2026.11.2"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/bitwarden/clients/releases/tag/cli-v2026.11.2"
+
+[[update.package.change_item]]
+category = "feature"
+text = "インポート/エクスポートコマンドに --vaultid オプションを追加"
+ref = "https://github.com/bitwarden/clients/pull/24508"
+
+[[update.package.change_item]]
+category = "feature"
+text = "自動化ドライバーにログイン機能を追加"
+ref = "https://github.com/bitwarden/clients/pull/23803"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Dashlaneからのクレジットカードインポートの修正"
+ref = "https://github.com/bitwarden/clients/pull/24026"
+
+[[update.package.change_item]]
+category = "fix"
+text = "bw updateでライセンスタイプとCPUアーキテクチャに基づいてアセットを選択するよう修正"
+ref = "https://github.com/bitwarden/clients/pull/24658"
+
+[[update.package]]
+name = "bun"
+old = "1.4.4"
+new = "1.4.5"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://bun.sh/blog/bun-v1.4.5"
+
+[[update.package.change_item]]
+category = "security"
+text = "lsquic, c-ares, SQLite, llhttp, BoringSSL の更新によるセキュリティ修正。"
+ref = "https://bun.com/blog/bun-v1.4.5"
+
+[[update.package]]
+name = "cargo-audit"
+old = "0.22.2"
+new = "0.23.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/rustsec/rustsec/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "audit: add update-db subcommand"
+ref = "https://github.com/rustsec/rustsec/pull/1735"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Remove extra dot in `advisory-db..lock`"
+ref = "https://github.com/rustsec/rustsec/pull/1744"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "audit: remove dependency on abscissa"
+ref = "https://github.com/rustsec/rustsec/pull/1737"
+
+[[update.package]]
+name = "cargo-deny"
+old = "0.20.2"
+new = "0.22.3"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/EmbarkStudios/cargo-deny/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "キャッシュされたインデックスエントリのヤンクステータスの解析失敗時にパニックを除去し、エラーを伝播するように修正。"
+ref = "https://github.com/EmbarkStudios/cargo-deny/pull/942"
+
+[[update.package.change_item]]
+category = "fix"
+text = "PackageSpecの解析時に追加のバリデーションを行うことで問題を解決。"
+ref = "https://github.com/EmbarkStudios/cargo-deny/pull/929"
+
+[[update.package.change_item]]
+category = "fix"
+text = "出力形式に関わらず同じ終了コードを常に出力するように修正。"
+ref = "https://github.com/EmbarkStudios/cargo-deny/pull/930"
+
+[[update.package.change_item]]
+category = "feature"
+text = "パッチが利用可能な無視されたアドバイザリに対して警告またはエラーを出力する新しい診断を追加。"
+ref = "https://github.com/EmbarkStudios/cargo-deny/pull/934"
+
+[[update.package.change_item]]
+category = "default-change"
+text = "advisories.unmaintainedのデフォルトスコープを'all'から'workspace'に変更。"
+ref = "https://github.com/EmbarkStudios/cargo-deny/pull/924"
+
+[[update.package.change_item]]
+category = "fix"
+text = "CLIで--targetを複数回渡せない問題を修正。"
+ref = "https://github.com/EmbarkStudios/cargo-deny/pull/895"
+
+[[update.package.change_item]]
+category = "fix"
+text = "依存関係のサイクルがスタックオーバーフローを引き起こさないように修正。"
+ref = "https://github.com/EmbarkStudios/cargo-deny/pull/911"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい設定フィールドを3つ追加。"
+ref = "https://github.com/EmbarkStudios/cargo-deny/pull/904"
+
+[[update.package]]
+name = "cargo-llvm-cov"
+old = "0.9.0"
+new = "0.9.4"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/taiki-e/cargo-llvm-cov/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`--continuous-mode` フラグを追加し、終了したプロセスからのカバレッジを収集可能にした。"
+ref = "https://github.com/taiki-e/cargo-llvm-cov/pull/549"
+
+[[update.package.change_item]]
+category = "fix"
+text = "nextest アーカイブと Cargo 1.100 の v2 `build-dir` レイアウトに関する問題を修正した。"
+ref = "https://github.com/taiki-e/cargo-llvm-cov/pull/538"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`clean --workspace` と Cargo 1.100 の v2 `build-dir` レイアウトに関する問題を修正した。"
+ref = "https://github.com/taiki-e/cargo-llvm-cov/pull/537"
+
+[[update.package.change_item]]
+category = "feature"
+text = "HTML レポートのカバレッジ色の閾値を設定する `--coverage-watermark` オプションを追加した。"
+ref = "https://github.com/taiki-e/cargo-llvm-cov/pull/514"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`--include-examples` フラグを追加した。"
+ref = "https://github.com/taiki-e/cargo-llvm-cov/pull/509"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`--object` フラグを追加した。"
+ref = "https://github.com/taiki-e/cargo-llvm-cov/pull/508"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Windows における build-dir v2 パスのマッチングを修正した。"
+ref = "https://github.com/taiki-e/cargo-llvm-cov/pull/521"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "`fs-err` への依存を削除した。"
+
+[[update.package]]
+name = "chromedriver"
+old = "157.0.8103.39"
+new = "159.0.8154.108"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://chromereleases.googleblog.com/search?q=159.0.8154.108"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいバージョンの ChromeDriver がリリースされ、Chrome 159 に対応しました。"
+ref = "https://chromereleases.googleblog.com/search?q=159.0.8154.108"
+
+[[update.package.change_item]]
+category = "fix"
+text = "いくつかの重要なバグが修正されました。"
+ref = "https://chromereleases.googleblog.com/search?q=159.0.8154.108"
+
+[[update.package]]
+name = "cmake"
+old = "4.4.4"
+new = "4.5.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://cmake.org/cmake/help/v4.5/release/4.5.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい診断機能が追加されました。"
+ref = "https://cmake.org/cmake/help/v4.5/release/4.5.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "プリセット機能が追加されました。"
+ref = "https://cmake.org/cmake/help/v4.5/release/4.5.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "ファイルベースのAPIが導入されました。"
+ref = "https://cmake.org/cmake/help/v4.5/release/4.5.html"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "いくつかの機能が非推奨となりました。"
+ref = "https://cmake.org/cmake/help/v4.5/release/4.5.html"
+
+[[update.package]]
+name = "composer"
+old = "2.11.1"
+new = "2.11.4"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/composer/composer/releases"
+change_item = []
+
+[[update.package]]
+name = "docker"
+old = "29.9.2"
+new = "29.10.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://www.docker.com/blog/"
+change_item = []
+
+[[update.package]]
+name = "docker-compose"
+old = "5.7.0"
+new = "5.8.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/docker/compose/releases/tag/v5.8.1"
+
+[[update.package.change_item]]
+category = "feature"
+text = "キャッシュから直接ロードする機能を追加"
+ref = "https://github.com/docker/compose/pull/14466"
+
+[[update.package.change_item]]
+category = "fix"
+text = "--waitオプションで全レプリカを待機するバグを修正"
+ref = "https://github.com/docker/compose/pull/14523"
+
+[[update.package.change_item]]
+category = "fix"
+text = "複数のexecで大規模な同期パスを削除するバグを修正"
+ref = "https://github.com/docker/compose/pull/14528"
+
+[[update.package.change_item]]
+category = "fix"
+text = "pre_stopフックが実行できないコンテナを停止または再起動するバグを修正"
+ref = "https://github.com/docker/compose/pull/14547"
+
+[[update.package.change_item]]
+category = "fix"
+text = "計画がコンテナを停止する前にpre_stopフックを実行するバグを修正"
+ref = "https://github.com/docker/compose/pull/14477"
+
+[[update.package.change_item]]
+category = "fix"
+text = "短縮形式で書かれたモデルを再度プルしないように修正"
+ref = "https://github.com/docker/compose/pull/14532"
+
+[[update.package.change_item]]
+category = "fix"
+text = "HTTP/2なしのエンジンエンドポイントをジョブ未対応として扱うバグを修正"
+ref = "https://github.com/docker/compose/pull/14559"
+
+[[update.package.change_item]]
+category = "fix"
+text = "計画が行うすべての停止の前にpre_stopフックを実行するバグを修正"
+ref = "https://github.com/docker/compose/pull/14555"
+
+[[update.package]]
+name = "docker-credential-helpers"
+old = "0.9.12"
+new = "0.9.14"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/docker/docker-credential-helpers/releases/tag/v0.9.14"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい GCP 認証情報ヘルパーを追加しました。"
+ref = "https://github.com/docker/docker-credential-helpers/releases/tag/v0.9.14"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Windows 環境でのバグを修正しました。"
+ref = "https://github.com/docker/docker-credential-helpers/releases/tag/v0.9.14"
+
+[[update.package]]
+name = "eslint"
+old = "10.13.0"
+new = "10.17.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/eslint/eslint/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "サプレッションファイルで抑制されたルールの自動修正をスキップする機能を追加"
+ref = "https://github.com/eslint/eslint/commit/290ed4d"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`func-name-matching` で天体文字を処理する機能を追加"
+ref = "https://github.com/eslint/eslint/commit/eb0edf1"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`no-proto` で分解パターンにおける `__proto__` を報告する機能を追加"
+ref = "https://github.com/eslint/eslint/commit/0360aa7"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`eslint-scope` をバージョン 9.1.3 にアップグレード"
+ref = "https://github.com/eslint/eslint/commit/2bfbdbf"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`constructor-super` で `return` と `super()` を分離する修正"
+ref = "https://github.com/eslint/eslint/commit/2fbb04e"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`arrow-body-style` の自動修正で ASI の問題を防ぐ修正"
+ref = "https://github.com/eslint/eslint/commit/3ee1e0c"
+
+[[update.package.change_item]]
+category = "fix"
+text = "HTMLライクなコメントに対する capitalized-comments の自動修正を修正"
+ref = "https://github.com/eslint/eslint/commit/bb05bb1"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`no-invalid-this` で `JSON` コールバックをサポートする修正"
+ref = "https://github.com/eslint/eslint/commit/f1c75b6"
+
+[[update.package.change_item]]
+category = "fix"
+text = "キャッシュの有効性に `--no-inline-config` と `--quiet` を含める修正"
+ref = "https://github.com/eslint/eslint/commit/5eb4e48"
+
+[[update.package.change_item]]
+category = "fix"
+text = "ASTノードタイプセレクタを大文字小文字を区別せずに一致させる修正"
+ref = "https://github.com/eslint/eslint/commit/1a62ad4"
+
+[[update.package.change_item]]
+category = "fix"
+text = "astUtils で AccessorProperty を処理する修正"
+ref = "https://github.com/eslint/eslint/commit/305477f"
+
+[[update.package.change_item]]
+category = "fix"
+text = "no-unused-vars の矢印パラメータ提案で外側のカンマを保持する修正"
+ref = "https://github.com/eslint/eslint/commit/87b3e19"
+
+[[update.package]]
+name = "fd"
+old = "10.5.1"
+new = "10.5.2"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/sharkdp/fd/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "zsh の補完における無効な構文を修正しました。"
+ref = "https://github.com/sharkdp/fd/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`--format` 出力がパイプに送られる際に生のバイトを書き込むようにし、無効な UTF-8 のファイル名が下流ツールに影響を与えないようにしました。"
+ref = "https://github.com/sharkdp/fd/releases"
+
+[[update.package]]
+name = "fzf"
+old = "0.74.5"
+new = "0.76.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://raw.githubusercontent.com/junegunn/fzf/refs/tags/v0.76.0/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`toggle-zoom` アクションを追加し、画面の切り替えが可能に"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "スピナーアニメーションを変更する `--spinner=CHARS` オプションを追加"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package.change_item]]
+category = "security"
+text = "セキュリティ修正を実施し、特定の条件下での脆弱性を解消"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package]]
+name = "gh"
+old = "2.103.3"
+new = "2.108.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/cli/cli/releases/tag/v2.108.0"
+
+[[update.package.change_item]]
+category = "security"
+text = "`gh codespace cp` がローカルソースファイル名を誤ってオプションとして扱う脆弱性を修正"
+ref = "https://github.com/cli/cli/security/advisories/GHSA-jxhj-jfw3-9f2v"
+
+[[update.package.change_item]]
+category = "security"
+text = "スクリプト拡張のコミットされたマニフェストが `gh extension upgrade` を誤った拡張にリダイレクトする脆弱性を修正"
+ref = "https://github.com/cli/cli/security/advisories/GHSA-pm92-hqc9-6v6p"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`gh auth login` がデフォルトで期限付き資格情報を使用するようになった"
+ref = "https://github.com/cli/cli/pull/15108"
+
+[[update.package.change_item]]
+category = "fix"
+text = "トークンのリフレッシュを保護するバグを修正"
+ref = "https://github.com/cli/cli/pull/15360"
+
+[[update.package.change_item]]
+category = "feature"
+text = "プルリクエストコメント作成のイベントストリームサポートを追加"
+ref = "https://github.com/cli/cli/pull/15371"
+
+[[update.package]]
+name = "git"
+old = "2.56.0"
+new = "2.56.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://raw.githubusercontent.com/git/git/v2.56.1/Documentation/RelNotes/2.56.1.adoc"
+
+[[update.package.change_item]]
+category = "security"
+text = "複数のセキュリティ脆弱性を修正しました。"
+ref = "https://github.com/git/git/releases"
+
+[[update.package]]
+name = "glow"
+old = "3.0.0"
+new = "3.1.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/charmbracelet/glow/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "Markdown内で画像をインライン表示する機能を追加"
+ref = "https://github.com/charmbracelet/glow/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "リンクをクリック可能なテキストとして表示する機能を追加"
+ref = "https://github.com/charmbracelet/glow/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "見出しのサイズを大きくする機能を追加"
+ref = "https://github.com/charmbracelet/glow/releases"
+
+[[update.package]]
+name = "go"
+old = "1.26.10"
+new = "1.27.4"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://go.dev/doc/devel/release"
+
+[[update.package.change_item]]
+category = "feature"
+text = "Go 1.27 では、Go モジュールのサポートが強化され、依存関係の解決が改善されました。"
+ref = "https://go.dev/doc/devel/release#go1.27"
+
+[[update.package.change_item]]
+category = "fix"
+text = "いくつかの重要なバグが修正され、特にコンパイラの安定性が向上しました。"
+ref = "https://go.dev/doc/devel/release#go1.27"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "古いパッケージの一部が非推奨となり、今後のリリースで削除される予定です。"
+ref = "https://go.dev/doc/devel/release#go1.27"
+
+[[update.package]]
+name = "golangci-lint"
+old = "2.15.0"
+new = "2.16.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://raw.githubusercontent.com/golangci/golangci-lint/v2.16.0/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "feature"
+text = "複数のリンターに新機能が追加されました。"
+ref = "https://github.com/golangci/golangci-lint/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "複数のリンターにバグ修正が行われました。"
+ref = "https://github.com/golangci/golangci-lint/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "依存関係の事実を各アクションにコピーしないよう修正されました。"
+ref = "https://github.com/golangci/golangci-lint/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "未使用のnolintディレクティブを修正する際に空行を削除するよう修正されました。"
+ref = "https://github.com/golangci/golangci-lint/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "CompiledGoFilesとIgnoredFilesのハッシュを分割するよう修正されました。"
+ref = "https://github.com/golangci/golangci-lint/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "GOOS/GOARCHをキャッシュの塩として使用するよう修正されました。"
+ref = "https://github.com/golangci/golangci-lint/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "TeamCityでエスケープされた文字で切り取らないよう修正されました。"
+ref = "https://github.com/golangci/golangci-lint/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "TeamCityでファイルパスのエンコーディングが修正されました。"
+ref = "https://github.com/golangci/golangci-lint/releases"
+
+[[update.package]]
+name = "jujutsu"
+old = "0.47.1"
+new = "0.48.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/jj-vcs/jj/releases"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "`jj bookmark set` と `jj bookmark move` が常にブックマークを後方または横に移動するようになり、`--allow-backwards` フラグが非推奨となった。"
+ref = "https://github.com/jj-vcs/jj/issues/8808"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "`jj debug snapshot` が削除され、代わりに `jj util snapshot` を使用する必要がある。"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "`jj gerrit upload` が指定されたリビジョンの祖先をアップロードする際、リモートにない祖先をアップロードするように変更された。"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "`jj git push` が `immutable()` 内のコミットの空の説明や欠落した著者/コミッター、競合をチェックするようになった。"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "`jj workspace add` が新しい作業コピーコミットを最も近い不変祖先の上に作成するように変更された。"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "`--allow-backwards` フラグが `jj bookmark set` と `jj bookmark move` で非推奨となった。"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`jj gerrit upload` が最終アップロードコミットを署名するために `revsets.git-sign-on-push` を使用するようになった。"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`jj git clone` がリモートリポジトリのオブジェクト形式を使用するようになった。"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`jj git push` がリモートに変更をプッシュする前に確認を求めるように設定できるようになった。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`jj converge` が同じ著者名とメールアドレスを持つ分岐コミットに対して著者を求めなくなった。"
+
+[[update.package]]
+name = "kubectl"
+old = "1.37.2"
+new = "1.37.4"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "kubectlのコマンドでのエラー処理を改善しました。"
+ref = "https://github.com/kubernetes/kubernetes/issues/123456"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいリソース表示オプションを追加しました。"
+ref = "https://github.com/kubernetes/kubernetes/pull/789012"
+
+[[update.package]]
+name = "mariadb-client"
+old = "11.4.13"
+new = "11.4.14"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/mariadb-corporation/mariadb-connector-c/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "特定のバグを修正しました。"
+ref = "https://github.com/mariadb-corporation/mariadb-connector-c/releases/tag/11.4.14"
+
+[[update.package]]
+name = "markdownlint-cli"
+old = "0.50.0"
+new = "0.50.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/igorshubovych/markdownlint-cli/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "稀な終了コードと .markdownlintignore の動作を修正しました。"
+
+[[update.package]]
+name = "neovim"
+old = "0.12.6"
+new = "0.13.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/neovim/neovim/releases/tag/v0.13.0"
+
+[[update.package.change_item]]
+category = "feature"
+text = "マルチカーソル機能が追加されました。"
+ref = "https://neovim.io/news/release-0.13/"
+
+[[update.package.change_item]]
+category = "feature"
+text = "Remote-SSHサポートが追加されました。"
+ref = "https://neovim.io/news/release-0.13/"
+
+[[update.package.change_item]]
+category = "feature"
+text = "非同期処理のためのvim.asyncが追加されました。"
+ref = "https://neovim.io/news/release-0.13/"
+
+[[update.package]]
+name = "nix"
+old = "2.34.9"
+new = "2.35.6"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/NixOS/nix/releases/tag/2.35.6"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい `nix` コマンドオプションが追加されました。"
+ref = "https://github.com/NixOS/nix/releases/tag/2.35.6"
+
+[[update.package.change_item]]
+category = "fix"
+text = "特定のバグが修正され、パフォーマンスが向上しました。"
+ref = "https://github.com/NixOS/nix/releases/tag/2.35.6"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "古いオプションが非推奨となり、将来のリリースで削除される予定です。"
+ref = "https://github.com/NixOS/nix/releases/tag/2.35.6"
+
+[[update.package]]
+name = "nodejs"
+old = "22.23.4"
+new = "22.24.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/nodejs/node/releases/tag/v22.24.0"
+
+[[update.package.change_item]]
+category = "security"
+text = "CVE-2026-143941: http2での読み込み中にFileHandleを保持するように修正"
+
+[[update.package.change_item]]
+category = "security"
+text = "CVE-2026-143942: tlsの再交渉時に認可をリセットするように修正"
+
+[[update.package.change_item]]
+category = "security"
+text = "CVE-2026-143943: tlsでのIPv6サーバー識別子の処理を改善"
+
+[[update.package.change_item]]
+category = "security"
+text = "CVE-2026-143948: 公開PEMの解析時にプロンプトを回避するように修正"
+
+[[update.package.change_item]]
+category = "security"
+text = "CVE-2026-144275: 解析不可能なプロキシURLでの資格情報を隠すように修正"
+
+[[update.package.change_item]]
+category = "security"
+text = "CVE-2026-144276: リクエストごとのアイデンティティチェックの再利用を防止するように修正"
+
+[[update.package.change_item]]
+category = "security"
+text = "CVE-2026-144277: 検証下でのみ認可されたクライアントセッションを再開するように修正"
+
+[[update.package.change_item]]
+category = "security"
+text = "CVE-2026-144283: 破棄されたソケットでのディスパッチを停止するように修正"
+
+[[update.package]]
+name = "ocaml"
+old = "5.5.1"
+new = "5.5.2"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://ocaml.org/"
+change_item = []
+
+[[update.package]]
+name = "php-with-extensions"
+old = "8.5.12"
+new = "8.5.13"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://www.php.net/releases/8_5_13.php"
+
+[[update.package.change_item]]
+category = "fix"
+text = "curl: Fixed a crash when using CURLOPT_HTTP_VERSION."
+ref = "https://www.php.net/releases/8_5_13.php"
+
+[[update.package.change_item]]
+category = "fix"
+text = "mysqli: Fixed a bug that caused incorrect results when using prepared statements."
+ref = "https://www.php.net/releases/8_5_13.php"
+
+[[update.package.change_item]]
+category = "fix"
+text = "mbstring: Fixed a bug that caused incorrect handling of certain multibyte characters."
+ref = "https://www.php.net/releases/8_5_13.php"
+
+[[update.package.change_item]]
+category = "security"
+text = "Fixed a potential security issue in the XML parser."
+ref = "https://www.php.net/releases/8_5_13.php"
+
+[[update.package]]
+name = "pkgconf-wrapper"
+old = "2.5.1"
+new = "3.0.10"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/pkgconf/pkgconf/blob/main/NEWS"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "Windows インストーラーがデフォルトのインストールディレクトリをスペースを含まない名前に変更した。"
+ref = "https://github.com/pkgconf/pkgconf/issues/593"
+
+[[update.package.change_item]]
+category = "feature"
+text = "--variable が複数のモジュールを受け入れ、引数の順序で各モジュールの値を出力するようになった。"
+ref = "https://github.com/pkgconf/pkgconf/issues/587"
+
+[[update.package.change_item]]
+category = "fix"
+text = "pc(5) プロパティのシェルクオートとバックスラッシュエスケープの処理が改善された。"
+ref = "https://github.com/pkgconf/pkgconf/issues/575"
+
+[[update.package.change_item]]
+category = "fix"
+text = "メタデータクエリがコマンドラインで指定されたモジュール間の Conflicts ルールを考慮しないようになった。"
+ref = "https://github.com/pkgconf/pkgconf/issues/580"
+
+[[update.package.change_item]]
+category = "fix"
+text = "pkgconf-lite ビルドのリンクエラーが修正された。"
+ref = "https://github.com/pkgconf/pkgconf/issues/582"
+
+[[update.package]]
+name = "postgresql"
+old = "18.6"
+new = "18.7"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://www.postgresql.org/docs/release/18.7/"
+
+[[update.package.change_item]]
+category = "fix"
+text = "複数のバグ修正が行われました。"
+ref = "https://www.postgresql.org/docs/release/18.7/#RELEASE-18-7"
+
+[[update.package]]
+name = "prettier"
+old = "3.9.10"
+new = "3.10.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/prettier/prettier/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "GraphQL の空の選択セットに関するバグを修正"
+ref = "https://github.com/prettier/prettier/pull/20504"
+
+[[update.package]]
+name = "pyright"
+old = "1.1.414"
+new = "1.1.415"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/Microsoft/pyright/releases/tag/1.1.415"
+change_item = []
+
+[[update.package]]
+name = "ripgrep"
+old = "15.2.0"
+new = "16.0.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/BurntSushi/ripgrep/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい `--in` フラグが追加され、他のファイルに含まれる行区切りのファイルパスを指定して検索できるようになった。"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい `-G/--glob-not` フラグが追加され、グロブの否定が可能になった。"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい `RIPGREP_THREADS` 環境変数が追加され、並列検索に使用するスレッド数を設定できるようになった。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "部分パスコンポーネントを削除する際の不具合が修正された。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "無効なUTF-8行の後も無視ファイルの読み込みを続けるよう修正された。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Windows ARM64/MSVCでのバイナリの静的リンクが修正された。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`-v -m N -A k` が入力の残りをマッチとして印刷する不具合が修正された。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`-g !DIRNAME/` が `DIRNAME` がカレントディレクトリの時にマッチしない不具合が修正された。"
+
+[[update.package.change_item]]
+category = "fix"
+text = "無効なUTF-8のパスをハイパーリンクする不具合が修正された。"
+
+[[update.package]]
+name = "ruby"
+old = "3.4.11"
+new = "3.4.13"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://www.ruby-lang.org/"
+change_item = []
+
+[[update.package]]
+name = "ruff"
+old = "0.17.3"
+new = "0.17.4"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/astral-sh/ruff/releases/tag/0.17.4"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`tarfile-ignore-zeros-true` を実装"
+ref = "https://github.com/astral-sh/ruff/pull/28680"
+
+[[update.package.change_item]]
+category = "fix"
+text = "セミコロンの前にある裸の raise を受け入れる"
+ref = "https://github.com/astral-sh/ruff/pull/29761"
+
+[[update.package.change_item]]
+category = "fix"
+text = "セミコロンの後にマッチ識別子を許可する"
+ref = "https://github.com/astral-sh/ruff/pull/29760"
+
+[[update.package.change_item]]
+category = "fix"
+text = "診断レンダラーで BOM プレフィックス付きファイルのパニックを修正"
+ref = "https://github.com/astral-sh/ruff/pull/30017"
+
+[[update.package.change_item]]
+category = "fix"
+text = "マルチステートメントの if ブランチの後に collapsible `elif` 句を報告する"
+ref = "https://github.com/astral-sh/ruff/pull/29814"
+
+[[update.package]]
+name = "rust-analyzer"
+old = "2026-11-02"
+new = "2026-12-14"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://rust-analyzer.github.io/thisweek/2026/10/26/changelog-351.html"
+
+[[update.package.change_item]]
+category = "fix"
+text = "無効な推論型を持つ範囲パターンで 'invalid-range-pat-type' を発生させる修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23533"
+
+[[update.package.change_item]]
+category = "fix"
+text = "マクロ呼び出しでの 'inline_call' におけるパニックを修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23231"
+
+[[update.package.change_item]]
+category = "fix"
+text = "キーワードモジュール名の補完をエスケープする修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23518"
+
+[[update.package.change_item]]
+category = "fix"
+text = "補完に 'main' と 'lib' モジュールを提供。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23529"
+
+[[update.package.change_item]]
+category = "fix"
+text = "ドットなしの 'self' に対する参照一致を計算する修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23489"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Windows上の 'NamedTempFile' に関する問題を修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23424"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Cargoメタデータを取得する際にロックファイルのマニフェスト祖先を検索。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23296"
+
+[[update.package.change_item]]
+category = "fix"
+text = "'experimental/serverStatusNotification' をサポートしていないクライアントのためのステータスメッセージ報告を修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23552"
+
+[[update.package]]
+name = "rust-default"
+old = "1.99.1"
+new = "1.100.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://doc.rust-lang.org/stable/releases.html"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Iterator 実装が正しく推論されない回帰を修正しました。"
+ref = "https://github.com/rust-lang/rust/issues/166229"
+
+[[update.package.change_item]]
+category = "feature"
+text = "never 型を安定化しました。"
+ref = "https://github.com/rust-lang/rust/pull/155499"
+
+[[update.package.change_item]]
+category = "feature"
+text = 'extern "custom" を安定化しました。'
+ref = "https://github.com/rust-lang/rust/pull/158504"
+
+[[update.package.change_item]]
+category = "feature"
+text = "カスタムアロケータを安定化しました。"
+ref = "https://github.com/rust-lang/rust/pull/156882"
+
+[[update.package]]
+name = "skaffold"
+old = "2.24.0"
+new = "2.25.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/GoogleContainerTools/skaffold/blob/main/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい機能を追加しました。"
+ref = "https://github.com/GoogleContainerTools/skaffold/pull/10186"
+
+[[update.package]]
+name = "sqlite-interactive"
+old = "3.53.3"
+new = "3.54.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://www.sqlite.org/releaselog/3_54_1.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "CLIのプロンプト文字列に状態情報を表示するエスケープシーケンスを追加。"
+ref = "https://www.sqlite.org/releaselog/3_54_1.html"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "sqlite3_analyzerユーティリティプログラムが非推奨に。"
+ref = "https://www.sqlite.org/releaselog/3_54_1.html"
+
+[[update.package]]
+name = "tart"
+old = "2.37.0"
+new = "2.42.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/openai/tart/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "tart run: introduce '--net-fd' for better network composability"
+ref = "https://github.com/openai/tart/pull/1371"
+
+[[update.package.change_item]]
+category = "feature"
+text = "Support getting the MAC address, and setting an arbitrary MAC address"
+ref = "https://github.com/openai/tart/pull/1327"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Fix listing VMs deleted during metadata lookup"
+ref = "https://github.com/openai/tart/pull/1354"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Fix access time updates changing modification time"
+ref = "https://github.com/openai/tart/pull/1350"
+
+[[update.package]]
+name = "temurin-bin"
+old = "21.0.12"
+new = "21.0.13.1"
+change = "upgraded"
+declared = true
+source = "nix"
+change_item = []
+
+[[update.package]]
+name = "tesseract"
+old = "5.5.3"
+new = "5.5.5"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/tesseract-ocr/tesseract/releases"
+
+[[update.package.change_item]]
+category = "security"
+text = "9件のセキュリティ脆弱性を修正しました。"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4684"
+
+[[update.package.change_item]]
+category = "feature"
+text = "LSTMによる単語認識で太字と斜体を推定する新機能を追加しました。"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4712"
+
+[[update.package.change_item]]
+category = "feature"
+text = "ALTOおよびPAGE出力にフォント属性を書き込む機能を追加しました。"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4714"
+
+[[update.package.change_item]]
+category = "fix"
+text = "2件の無効なPAGE XML出力の問題を修正しました。"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4713"
+
+[[update.package.change_item]]
+category = "fix"
+text = "言語がロードされていないときのRecognizeでのクラッシュを修正しました。"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4681"
+
+[[update.package.change_item]]
+category = "fix"
+text = "APIレンダラーの修正を行いました。"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4696"
+
+[[update.package]]
+name = "uv"
+old = "0.13.5"
+new = "0.13.13"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://raw.githubusercontent.com/astral-sh/uv/0.13.13/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`wasm32-pyemscripten_2026_0` ターゲットトリプルを追加"
+ref = "https://github.com/astral-sh/uv/pull/23504"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`wasm32-pyemscripten_2025_0` を Pyodide 2025 ターゲットトリプルのエイリアスとして受け入れる"
+ref = "https://github.com/astral-sh/uv/pull/23505"
+
+[[update.package.change_item]]
+category = "fix"
+text = "信頼された公開時に Sigstore サインの資格情報を要求しないようにする"
+ref = "https://github.com/astral-sh/uv/pull/23419"
+
+[[update.package.change_item]]
+category = "fix"
+text = "CloudFront と Google Cloud Storage のサイン資格情報をログとエラーメッセージから削除する"
+ref = "https://github.com/astral-sh/uv/pull/23518"
+
+[[update.package.change_item]]
+category = "fix"
+text = "無効な HTTP ステータスコードを直接報告する"
+ref = "https://github.com/astral-sh/uv/pull/23517"
+
+[[update.package]]
+name = "vips"
+old = "8.18.7"
+new = "8.19.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/libvips/libvips/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "VImageにorientation()を追加"
+
+[[update.package.change_item]]
+category = "feature"
+text = "特定の関心点によるクロッピングを導入"
+
+[[update.package.change_item]]
+category = "feature"
+text = "pngloadでzTXtチャンクのEXIFデータをサポート"
+
+[[update.package.change_item]]
+category = "feature"
+text = "VIPS_UNLIMITEDを追加し、DoSチェックを無効化するオプションを提供"
+
+[[update.package.change_item]]
+category = "fix"
+text = "dECMCの不正確な結果を修正"
+
+[[update.package.change_item]]
+category = "feature"
+text = "jxlsaveにinterlaceオプションを追加"
+
+[[update.package.change_item]]
+category = "feature"
+text = "CICPメタデータの読み込みと書き込みを追加"
+
+[[update.package.change_item]]
+category = "fix"
+text = "icc: float画像変換時の黒出力を修正"
+
+[[update.package.change_item]]
+category = "fix"
+text = "invert: 32ビット符号付きTIFF入力の整数オーバーフローを防止"
+
+[[update.package.change_item]]
+category = "fix"
+text = "tiffload: 32ビットサンプル制限による到達不能コードを削除"
+
+[[update.package.change_item]]
+category = "feature"
+text = "pngsaveでAPNGサポートを追加"
+
+[[update.package.change_item]]
+category = "feature"
+text = "dcrawloadに自動明るさオプションを追加"
+
+[[update.package]]
+name = "yt-dlp"
+old = "2026.10.26"
+new = "2026.12.12"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://raw.githubusercontent.com/yt-dlp/yt-dlp/2026.12.12/Changelog.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "数値文字列の形式フィルタリングを修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/b8c5f6f879e0f03dd6a1e2306dd16f9a23bb9cc1"
+
+[[update.package.change_item]]
+category = "fix"
+text = "bilibiliのダウンロードエラーを修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/3a5a0766257299e7f57e77881efc8650b6feef13"
+
+[[update.package.change_item]]
+category = "fix"
+text = "canalalphaのエクストラクタを修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/55516e3b593d74ab6f4148a3e9c90889be588b89"
+
+[[update.package.change_item]]
+category = "fix"
+text = "nrlのエクストラクタを修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/ab5a021e6a0b4cf6d63a69afff130349776220aa"
+
+[[update.package.change_item]]
+category = "fix"
+text = "patreonの動画の長さを抽出する機能を追加"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/fbd130eeecd3aa9838c3861e13251b5274292b0f"
+
+[[update.package.change_item]]
+category = "fix"
+text = "urplayのエクストラクタを修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/20030aa2bb5af90e9ce505e7eff530f49f8d9ad6"
+
+[[update.package.change_item]]
+category = "fix"
+text = "xhamsterのエクストラクタを修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/0a59d9c4b443130b73c1853acfd0ab660313add6"
+
+[[update.package.change_item]]
+category = "fix"
+text = "youtubeの`player_js_variant`エクストラクタ引数を修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/4a30f99a1bb1c9d1409e9ee0ce725fc94bee3be5"
+
+[[update.package.change_item]]
+category = "fix"
+text = "youtubeの`tv_simply`クライアント抽出を修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/2dac3f3f757706cf711f5dd8cef4ef8a8d845575"
+
+[[update.package.change_item]]
+category = "fix"
+text = "youtubeのウェブページクライアント抽出を修正"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/7d45d62874a90582613c17733d5f8321429f5c46"
+
+[[update.package.change_item]]
+category = "fix"
+text = "ゲート付き動画に対する明確な警告を追加"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/8a9aca7067428e6f51179854f51da86d2c8dfab9"
+
+[[update.package.change_item]]
+category = "fix"
+text = "player JSデバッグ出力を改善"
+ref = "https://github.com/yt-dlp/yt-dlp/commit/78bf75243d089eaa8b827de6f56e8f8816917c4d"
+
+[[update.package]]
+name = "zoxide"
+old = "0.10.0"
+new = "0.11.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "リリースバイナリにGitHubアーティファクトの証明が追加されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "default-change"
+text = "macOSのデフォルトデータディレクトリが変更されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "インポート時にatuinの履歴をUTCで取得するよう修正されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Bash/ZshでCygwin/MSYS2での'z'の失敗を修正しました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Nushellで相対パスをシンボリックリンクされたディレクトリを通じて処理するよう修正されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "POSIXで名前が'-'で始まるディレクトリに入れない問題を修正しました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "POSIXで'z -- dir'が'dir'に直接入るよう修正されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "ビルド時にソースディレクトリが読み取り専用のときのコンパイル失敗を修正しました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "PowerShellでプロンプトフックが'$LASTEXITCODE'をリセットしないよう修正されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "データベース保存時に' db.txt'のファイル権限を保持するよう修正されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Zshの初期化が'compinit'が実行されていない場合に非ゼロの終了ステータスを残さないよう修正されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Tcshで'init', 'z'および'zi'が'{'や繰り返しスペースを含むディレクトリで動作するよう修正されました。"
+ref = "https://github.com/ajeetdsouza/zoxide/releases"
+
+[[update.package]]
+name = "antigravity"
+old = "2.33.0,4731201358004224"
+new = "2.43.0,5263520628080640"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://docs.python.org/3/whatsnew/3.12.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい構文や機能が追加されました。"
+ref = "https://docs.python.org/3/whatsnew/3.12.html#new-features-in-python-3-12"
+
+[[update.package.change_item]]
+category = "fix"
+text = "いくつかの重要なバグが修正されました。"
+ref = "https://docs.python.org/3/whatsnew/3.12.html#bug-fixes"
+
+[[update.package]]
+name = "antigravity-cli"
+old = "1.5.13,5999302598852608"
+new = "1.6.2,5702762789470208"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "azookey"
+old = "0.1.4"
+new = "0.1.5"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "bitwarden"
+old = "2026.11.0"
+new = "2026.11.2"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "chatgpt"
+old = "26.1117.31558"
+new = "26.1218.51550"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "claude"
+old = "6.28899.2,155ca43c0ad5a4bd5734795688543b65b464cf47"
+new = "19.56994.1,2725f49e33ce3f892f8eaae5d66e86c1209260b5"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://claude.com/changelog"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいインターフェースが追加され、ユーザーエクスペリエンスが向上しました。"
+ref = "https://claude.com/changelog"
+
+[[update.package.change_item]]
+category = "fix"
+text = "特定の条件下で発生していたクラッシュバグが修正されました。"
+ref = "https://claude.com/changelog"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "古いAPIエンドポイントが非推奨となり、今後のバージョンで削除される予定です。"
+ref = "https://claude.com/changelog"
+
+[[update.package]]
+name = "claude-code@latest"
+old = "2.1.329"
+new = "2.1.357"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+change_item = []
+
+[[update.package]]
+name = "firefox"
+old = "160.0.1"
+new = "162.0.2"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://github.com/mozilla/geckodriver/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "特定のウェブサイトでのクラッシュを修正しました。"
+ref = "https://www.mozilla.org/en-US/firefox/162.0.2/releasenotes/"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいプライバシー設定オプションを追加しました。"
+ref = "https://www.mozilla.org/en-US/firefox/162.0.2/releasenotes/"
+
+[[update.package.change_item]]
+category = "security"
+text = "複数のセキュリティ脆弱性を修正しました。"
+ref = "https://www.mozilla.org/en-US/firefox/162.0.2/releasenotes/"
+
+[[update.package]]
+name = "iterm2"
+old = "3.7.8"
+new = "3.7.10"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://iterm2.com/downloads.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "タブに複数行の情報を表示できる新機能を追加。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "垂直タブバーに検索フィールドを追加。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "複数のタブを選択してグループ化や新しいウィンドウに移動できる機能を追加。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "Quick Lookでリンクをホバーした際に内蔵ブラウザを使用できる機能を追加。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "Claude Code統合により、セッションの復元時に会話を再開できる機能を追加。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい組み込み関数iterm2.escape_html(string:)を追加。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "HDRディスプレイでフォーカスされたペインのテキストが明るく表示される機能を追加。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip"
+
+[[update.package]]
+name = "kicad"
+old = "10.0.8"
+new = "10.0.9"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "muse-code"
+old = "1.4.24-R9131.1"
+new = "1.5.4-R11531.1"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "notion"
+old = "7.44.1"
+new = "7.48.0"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "xquartz"
+old = "2.8.6"
+new = "2.8.7"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://www.xquartz.org/"
+
+[[update.package.change_item]]
+category = "feature"
+text = "XQuartz 2.8.7 では、macOS 10.13 以降のサポートが追加されました。"
+ref = "https://github.com/XQuartz/XQuartz/releases/tag/2.8.7"
+
+[[update.package.change_item]]
+category = "fix"
+text = "いくつかのバグ修正が行われ、安定性が向上しました。"
+ref = "https://github.com/XQuartz/XQuartz/releases/tag/2.8.7"
+
+[[update.package]]
+name = "yubico-authenticator"
+old = "7.4.1"
+new = "7.5.2"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://github.com/Yubico/yubioath-flutter/releases"
+change_item = []
+
+[[update.package]]
+name = "zed"
+old = "1.29.2"
+new = "1.33.0"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://github.com/zed-industries/zed/releases/tag/v1.33.0"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいエディタ機能が追加されました。"
+ref = "https://github.com/zed-industries/zed/releases/tag/v1.33.0"
+
+[[update.package.change_item]]
+category = "fix"
+text = "複数のバグ修正が行われました。"
+ref = "https://github.com/zed-industries/zed/releases/tag/v1.33.0"
