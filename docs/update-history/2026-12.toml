@@ -1696,3 +1696,23 @@ ref = "https://github.com/zed-industries/zed/releases/tag/v1.33.0"
 category = "fix"
 text = "複数のバグ修正が行われました。"
 ref = "https://github.com/zed-industries/zed/releases/tag/v1.33.0"
+
+[[update]]
+at = "2026-12-23T18:22:18Z"
+state_old = "0f17e5b8714384d7c6ec8d4eaf7c32f543cacbb2eea05f0b680c9aff71eba7e5"
+state_new = "bfc305feb7ceded5ed63385555d372255d116e826fd114cc43fab6a37dc86a9f"
+cursor_old = "8b9a3f4765e13ac7e8681205b29c667b67ba36d9"
+nixpkgs_old = "1e69be93f90631933f1b6cb823bc985c152d2575"
+nixpkgs_new = "1e69be93f90631933f1b6cb823bc985c152d2575"
+reference = "darwinConfigurations.ci-ref"
+severity = "none"
+overall = "1アプリ更新"
+
+[[update.package]]
+name = "antigravity-cli"
+old = "1.6.2,5702762789470208"
+new = "1.6.3,6436761342181376"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
