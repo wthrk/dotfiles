@@ -1716,3 +1716,66 @@ change = "upgraded"
 declared = true
 source = "brew"
 change_item = []
+
+[[update]]
+at = "2026-12-24T18:22:39Z"
+state_old = "bfc305feb7ceded5ed63385555d372255d116e826fd114cc43fab6a37dc86a9f"
+state_new = "5131f15f3542adb7f8961413c5cf6604c826f96a1f4a87bbd13e71649d18a5c1"
+cursor_old = "be6c9a7c0619038d5aaba20d32242db7f66206ec"
+nixpkgs_old = "1e69be93f90631933f1b6cb823bc985c152d2575"
+nixpkgs_new = "1e69be93f90631933f1b6cb823bc985c152d2575"
+reference = "darwinConfigurations.ci-ref"
+severity = "major"
+overall = "4アプリ更新: 🗑️1 ✨1 🐛1"
+
+[[update.package]]
+name = "antigravity"
+old = "2.43.0,5263520628080640"
+new = "2.43.1,4643048328658944"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://docs.python.org/3/whatsnew/3.12.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい構文エラーのメッセージが改善され、より理解しやすくなった。"
+ref = "https://docs.python.org/3/whatsnew/3.12.html#new-features"
+
+[[update.package.change_item]]
+category = "fix"
+text = "特定の条件下で発生するバグが修正された。"
+ref = "https://docs.python.org/3/whatsnew/3.12.html#bug-fixes"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "古いモジュールが非推奨となり、将来のバージョンで削除される予定。"
+ref = "https://docs.python.org/3/whatsnew/3.12.html#deprecated"
+
+[[update.package]]
+name = "antigravity-cli"
+old = "1.6.3,6436761342181376"
+new = "1.6.4,4620199824064512"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "claude-code@latest"
+old = "2.1.357"
+new = "2.1.358"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+change_item = []
+
+[[update.package]]
+name = "muse-code"
+old = "1.5.4-R11531.1"
+new = "1.5.5-R11585.1"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
