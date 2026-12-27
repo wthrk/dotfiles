@@ -74,9 +74,9 @@ origin = "none"
 discovered_at = "2026-09-03T18:30:25Z"
 
 ["brew/xquartz"]
-source = "https://www.xquartz.org/"
+source = "https://www.xquartz.org/releases/index.html"
 origin = "ai-discovered"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["brew/yubico-authenticator"]
 source = "https://github.com/Yubico/yubioath-flutter/releases"
@@ -107,7 +107,7 @@ discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/awscli2"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/bash-interactive"]
 source = "https://ftp.gnu.org/gnu/bash/"
@@ -120,7 +120,7 @@ discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/black"]
 origin = "none"
-discovered_at = "2026-07-11T20:09:39Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/bun"]
 origin = "none"
@@ -159,7 +159,7 @@ discovered_at = "2026-06-11T19:26:39Z"
 
 ["nix/cmake"]
 origin = "none"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/colima"]
 origin = "none"
@@ -180,7 +180,7 @@ discovered_at = "2026-10-27T21:33:42Z"
 
 ["nix/diesel-cli"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/direnv"]
 origin = "none"
@@ -227,7 +227,7 @@ discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/ffmpeg"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/firefox-bin"]
 origin = "none"
@@ -265,7 +265,7 @@ discovered_at = "2026-06-28T19:23:59Z"
 
 ["nix/graphviz"]
 origin = "none"
-discovered_at = "2026-09-03T18:30:25Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/iterm2"]
 source = "https://github.com/gnachman/iTerm2/releases"
@@ -283,6 +283,10 @@ discovered_at = "2026-12-23T06:39:45Z"
 ["nix/kubectl"]
 origin = "none"
 discovered_at = "2026-12-23T06:39:45Z"
+
+["nix/man-db"]
+origin = "none"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/mariadb-client"]
 source = "https://github.com/mariadb-corporation/mariadb-connector-c/releases"
@@ -303,8 +307,9 @@ origin = "ai-discovered"
 discovered_at = "2026-10-27T21:33:42Z"
 
 ["nix/nix"]
-origin = "none"
-discovered_at = "2026-12-23T06:39:45Z"
+source = "https://github.com/NixOS/nix/releases"
+origin = "ai-discovered"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/nodejs"]
 origin = "none"
@@ -325,7 +330,11 @@ discovered_at = "2026-07-20T20:42:57Z"
 
 ["nix/php-with-extensions"]
 origin = "none"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-27T18:21:39Z"
+
+["nix/pinentry-mac"]
+origin = "none"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/pkgconf-wrapper"]
 source = "https://github.com/pkgconf/pkgconf/blob/main/NEWS"
@@ -354,7 +363,7 @@ discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/ruff"]
 origin = "none"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/rust-analyzer"]
 source = "https://rust-analyzer.github.io/thisweek/2026/10/26/changelog-351.html"
@@ -391,7 +400,7 @@ discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/stylua"]
 origin = "none"
-discovered_at = "2026-10-27T21:33:42Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/tart"]
 origin = "none"
@@ -403,7 +412,7 @@ discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/tesseract"]
 origin = "none"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/texinfo-interactive"]
 origin = "none"
@@ -421,7 +430,7 @@ discovered_at = "2026-09-07T18:27:20Z"
 
 ["nix/uv"]
 origin = "none"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/vips"]
 origin = "none"
@@ -454,9 +463,9 @@ origin = "none"
 discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/zsh"]
-source = "https://zsh.sourceforge.io/News/"
+source = "https://github.com/zsh-users/zsh/blob/master/ChangeLog"
 origin = "ai-discovered"
-discovered_at = "2026-07-20T20:42:57Z"
+discovered_at = "2026-12-27T18:21:39Z"
 
 ["nix/zsh-completions"]
 origin = "none"

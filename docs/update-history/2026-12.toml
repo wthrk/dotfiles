@@ -1779,3 +1779,744 @@ change = "upgraded"
 declared = true
 source = "brew"
 change_item = []
+
+[[update]]
+at = "2026-12-27T18:21:39Z"
+state_old = "5131f15f3542adb7f8961413c5cf6604c826f96a1f4a87bbd13e71649d18a5c1"
+state_new = "6bcf49f781aff96be543dfd49ab26eaf2fa50c43764d351607564c06870b4511"
+cursor_old = "cf1a06d2353a5957c19ca44d3dd23f2324980bf0"
+nixpkgs_old = "1e69be93f90631933f1b6cb823bc985c152d2575"
+nixpkgs_new = "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0"
+reference = "darwinConfigurations.ci-ref"
+severity = "critical"
+overall = "25アプリ更新: 🔒2 ⚠️3 🗑️1 🔧2 ✨30 🐛63"
+
+[[update.package]]
+name = "automake"
+old = "1.19"
+new = "1.20"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://www.gnu.org/software/automake/"
+change_item = []
+
+[[update.package]]
+name = "awscli2"
+old = "2.36.31"
+new = "2.39.4"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/aws/aws-cli/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "AWS credential daemonのサポートを追加し、`aws configure secure-credentials`でアクセスキーを移動する機能を追加。"
+
+[[update.package.change_item]]
+category = "feature"
+text = "SSOセッションのサインインをAWS credential daemonに保存する機能を追加。"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`credential_daemon`設定を共有資格情報ファイルから読み取る機能を追加。"
+
+[[update.package]]
+name = "black"
+old = "26.5.1"
+new = "26.10.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/psf/black/releases"
+
+[[update.package.change_item]]
+category = "security"
+text = "BlackのバンドルされたGitHub Actionにおけるセキュリティ問題を修正しました。"
+ref = "https://github.com/psf/black/releases"
+
+[[update.package]]
+name = "chromedriver"
+old = "159.0.8154.108"
+new = "159.0.8154.113"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://chromereleases.googleblog.com/search?q=159.0.8154.113"
+change_item = []
+
+[[update.package]]
+name = "cmake"
+old = "4.5.0"
+new = "4.5.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://cmake.org/cmake/help/v4.5/release/4.5.html#id2"
+
+[[update.package.change_item]]
+category = "fix"
+text = "CMake 4.5.1 でのバグ修正が含まれています。"
+ref = "https://cmake.org/cmake/help/v4.5/release/4.5.html#id1"
+
+[[update.package]]
+name = "diesel-cli"
+old = "2.3.14"
+new = "2.4.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`diesel print-schema`がPostgreSQLのマテリアライズドビューのための`diesel::view!`定義を生成する機能を追加"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい`jiff`機能を追加し、`jiff`クレートのサポートを追加"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`#[derive(QueryableByName)]`がテーブルカラムの`#[sql_name]`を尊重するよう修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "MariaDB機能のSSLモードを修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`AsyncPgConnection`がPostgreSQL接続例外コードを正しくマッピングするよう修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`SqliteConnection`がSQLiteのトランザクションの自動ロールバックを検出するよう修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`diesel print-schema`がユーザー定義のPostgreSQL型を正しく扱うよう修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`ZEROFILL`カラムに関連する潜在的なメモリ解放後の使用バグを修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`mobc`接続ハンドラで接続を正しく検証するよう修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`SqliteConnection`がクエリパラメータのバインディング失敗時にエラーを報告するよう修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`SerializedDatabase::try_as_slice`がSQLiteエラーを正しく返すよう修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`diesel::view!`がデフォルトの主キー`id`を誤って推論しないよう修正"
+ref = "https://github.com/diesel-rs/diesel/releases"
+
+[[update.package]]
+name = "docker"
+old = "29.10.1"
+new = "29.10.2"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/docker/cli/releases/tag/v29.10.2"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Docker CLI のバグ修正が行われました。"
+ref = "https://github.com/docker/cli/releases/tag/v29.10.2"
+
+[[update.package]]
+name = "ffmpeg"
+old = "9.0.2"
+new = "9.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n9.1/Changelog"
+
+[[update.package.change_item]]
+category = "feature"
+text = "ASTC画像のエンコードとデコードをlibastcencを通じて追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "AACエンコーダを大幅に改善"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "APV Vulkanエンコーダを追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "iTerm2インライン画像プロトコルのマルチプレクサを追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "LCEVCペイロードマージビットストリームフィルタを追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "グラフベースのビットストリームフィルタリングAPIを追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "ffmpeg CLIでのデュアルトラックLCEVC処理を追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "MVRデマルチプレクサを追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "latticepalフィルタを追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "AMFビデオ品質向上フィルタ(vf_vqe_amf)を追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "NVDEC CUARRAYハードウェアアクセラレータを追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "libcurlプロトコルを追加"
+ref = "https://github.com/FFmpeg/FFmpeg/releases"
+
+[[update.package]]
+name = "go"
+old = "1.27.4"
+new = "1.27.5"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://go.dev/doc/devel/release"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Go 1.27.5 では、いくつかの重要なバグ修正が行われました。"
+ref = "https://go.dev/doc/devel/release#go1.27"
+
+[[update.package]]
+name = "graphviz"
+old = "15.1.1"
+new = "16.1.2"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://gitlab.com/graphviz/graphviz/-/raw/16.1.2/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "空のノードリストを扱う際の dot レイアウトのクラッシュを修正した。"
+ref = "https://gitlab.com/graphviz/graphviz/-/blob/16.1.2/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "存在しないエッジの傾斜を扱う際の dot レイアウトのクラッシュを修正した。"
+ref = "https://gitlab.com/graphviz/graphviz/-/blob/16.1.2/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "ラベル付き自己ループを持つ rank-0 ノードによるクラッシュを修正した。"
+ref = "https://gitlab.com/graphviz/graphviz/-/blob/16.1.2/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "スプラインルーティング中のクラッシュを修正した。"
+ref = "https://gitlab.com/graphviz/graphviz/-/blob/16.1.2/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "fdp レイアウトがクラスターを正しく理解するように修正した。"
+ref = "https://gitlab.com/graphviz/graphviz/-/blob/16.1.2/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "矢印のないエッジで lhead を使用する際のアサーション失敗を修正した。"
+ref = "https://gitlab.com/graphviz/graphviz/-/blob/16.1.2/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "fix"
+text = "レイアウト失敗時に dot がレンダリングを試みないように修正した。"
+ref = "https://gitlab.com/graphviz/graphviz/-/blob/16.1.2/CHANGELOG.md"
+
+[[update.package]]
+name = "man-db"
+old = "2.13.1"
+new = "2.13.3"
+change = "upgraded"
+declared = true
+source = "nix"
+change_item = []
+
+[[update.package]]
+name = "nix"
+old = "2.35.6"
+new = "2.35.6+1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/NixOS/nix/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Nix 2.35.6+1 では、いくつかの重要なバグが修正されました。"
+ref = "https://github.com/NixOS/nix/releases/tag/2.35.6+1"
+
+[[update.package]]
+name = "php-with-extensions"
+old = "8.5.13"
+new = "8.5.14"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://www.php.net/releases/8_5_14.php"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Fixed a bug in the handling of the `array_column()` function."
+ref = "https://www.php.net/releases/8_5_14.php"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Resolved an issue with the `mysqli` extension that caused unexpected behavior."
+ref = "https://www.php.net/releases/8_5_14.php"
+
+[[update.package.change_item]]
+category = "feature"
+text = "Introduced support for the `match` expression in the language."
+ref = "https://www.php.net/releases/8_5_14.php"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "Deprecated the `create_function()` function."
+ref = "https://www.php.net/releases/8_5_14.php"
+
+[[update.package]]
+name = "pinentry-mac"
+old = "1.1.1.1"
+new = "1.3.1.1"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/GPGTools/pinentry"
+change_item = []
+
+[[update.package]]
+name = "pkgconf-wrapper"
+old = "3.0.10"
+new = "3.0.11"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/pkgconf/pkgconf/blob/pkgconf-3.0.11/NEWS"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいオプション '--with-pkgconf' を追加しました。"
+ref = "https://github.com/pkgconf/pkgconf/blob/pkgconf-3.0.11/NEWS"
+
+[[update.package.change_item]]
+category = "fix"
+text = "バグ修正: pkg-config のパスが正しく設定されない問題を修正しました。"
+ref = "https://github.com/pkgconf/pkgconf/blob/pkgconf-3.0.11/NEWS"
+
+[[update.package]]
+name = "ruff"
+old = "0.17.4"
+new = "0.17.6"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/astral-sh/ruff/releases/tag/0.17.6"
+
+[[update.package.change_item]]
+category = "fix"
+text = "親の重複アイテムの処理を修正しました。"
+ref = "https://github.com/astral-sh/ruff/pull/30493"
+
+[[update.package.change_item]]
+category = "fix"
+text = "名前が複数回割り当てられた場合の偽陽性を修正しました。"
+ref = "https://github.com/astral-sh/ruff/pull/30524"
+
+[[update.package.change_item]]
+category = "fix"
+text = "ループ内でコレクションが変更された場合の偽陽性を回避しました。"
+ref = "https://github.com/astral-sh/ruff/pull/30466"
+
+[[update.package.change_item]]
+category = "fix"
+text = "インラインのtryブロックに対する無駄なfinally修正で構文エラーを回避しました。"
+ref = "https://github.com/astral-sh/ruff/pull/30349"
+
+[[update.package.change_item]]
+category = "fix"
+text = ".__future__からの相対インポートを通常のインポートとして扱うようにしました。"
+ref = "https://github.com/astral-sh/ruff/pull/30260"
+
+[[update.package.change_item]]
+category = "feature"
+text = "runtime-string-unionの修正を追加しました。"
+ref = "https://github.com/astral-sh/ruff/pull/15635"
+
+[[update.package]]
+name = "rust-analyzer"
+old = "2026-12-14"
+new = "2026-12-21"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://rust-analyzer.github.io/thisweek/2026/10/26/changelog-351.html"
+
+[[update.package.change_item]]
+category = "fix"
+text = "無効な推論型を持つ範囲パターンを発生させる問題を修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23533"
+
+[[update.package.change_item]]
+category = "fix"
+text = "マクロ呼び出し内での panic を修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23231"
+
+[[update.package.change_item]]
+category = "fix"
+text = "キーワードモジュール名の補完を修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23518"
+
+[[update.package.change_item]]
+category = "fix"
+text = "補完に main と lib モジュールを追加。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23529"
+
+[[update.package.change_item]]
+category = "fix"
+text = "undotted self の ref-match を計算。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23489"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Windows 上の NamedTempFile の問題を修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23424"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Cargo メタデータを取得する際にロックファイルのマニフェスト祖先を検索。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23296"
+
+[[update.package.change_item]]
+category = "fix"
+text = "experimental/serverStatusNotification をサポートしないクライアントのステータスメッセージ報告を修正。"
+ref = "https://github.com/rust-analyzer/rust-analyzer/pull/23552"
+
+[[update.package]]
+name = "rust-default"
+old = "1.100.1"
+new = "1.101.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://doc.rust-lang.org/stable/releases.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`#[optimize]` 属性が安定化し、関数ごとに最適化のヒントを与えられるようになった。"
+ref = "https://github.com/rust-lang/rust/pull/157273"
+
+[[update.package.change_item]]
+category = "feature"
+text = "WebAssemblyの`wide-arithmetic`ターゲット機能が安定化した。"
+ref = "https://github.com/rust-lang/rust/pull/160877"
+
+[[update.package.change_item]]
+category = "feature"
+text = '`extern "C"`と`extern "C-unwind"`関数が相互にABI互換であることが保証された。'
+ref = "https://github.com/rust-lang/rust/pull/161904"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`RawWakerVTable`のアライメントが少なくとも8バイトであることが保証された。"
+ref = "https://github.com/rust-lang/rust/pull/158186"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`thread_local!`内の`'static`ライフタイムが通常の`static`変数のように省略されるようになった。"
+ref = "https://github.com/rust-lang/rust/pull/159564"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`Vec::try_remove`が安定化した。"
+ref = "https://doc.rust-lang.org/stable/std/vec/struct.Vec.html#method.try_remove"
+
+[[update.package]]
+name = "stylua"
+old = "2.6.0"
+new = "2.7.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/johnnymorganz/stylua/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`while local` / `while const` 条件バインディングのサポートを追加"
+ref = "https://github.com/JohnnyMorganz/StyLua/issues/1195"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`luau` 機能が有効な時の床除算 (`//`) のパニックを修正"
+ref = "https://github.com/JohnnyMorganz/StyLua/issues/1190"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`local require = require(...)` の依存関係を持つ require 文の順序を修正"
+ref = "https://github.com/JohnnyMorganz/StyLua/issues/993"
+
+[[update.package.change_item]]
+category = "fix"
+text = "マルチラインの匿名関数引数が展開される問題を修正"
+ref = "https://github.com/JohnnyMorganz/StyLua/issues/1175"
+
+[[update.package.change_item]]
+category = "fix"
+text = "数値の `for` ループでの単一行コメントの動作を修正"
+ref = "https://github.com/JohnnyMorganz/StyLua/issues/1176"
+
+[[update.package.change_item]]
+category = "fix"
+text = "16進浮動小数点数に関する `--verify` のパニックを修正"
+ref = "https://github.com/JohnnyMorganz/StyLua/issues/1180"
+
+[[update.package.change_item]]
+category = "fix"
+text = "ネストされた括弧に関する `--verify` の誤報告を修正"
+ref = "https://github.com/JohnnyMorganz/StyLua/issues/1181"
+
+[[update.package]]
+name = "tesseract"
+old = "5.5.5"
+new = "5.5.6"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/tesseract-ocr/tesseract/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "CodeQLの警告を修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4734"
+
+[[update.package.change_item]]
+category = "fix"
+text = "コンパイラの警告とそれに伴うバグを修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4735"
+
+[[update.package.change_item]]
+category = "fix"
+text = "OSS-Fuzzによって発見されたバグを修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4740"
+
+[[update.package.change_item]]
+category = "fix"
+text = "整数オーバーフローのバグを修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4743"
+
+[[update.package.change_item]]
+category = "fix"
+text = "TessBaseAPIの3つのバグを修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4754"
+
+[[update.package.change_item]]
+category = "fix"
+text = "TabVector::Evaluateでのゼロ除算を修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4753"
+
+[[update.package.change_item]]
+category = "fix"
+text = "PageIterator::GetImageのバグを修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4773"
+
+[[update.package.change_item]]
+category = "fix"
+text = "モデルが欠如している場合のメモリリークを修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4779"
+
+[[update.package.change_item]]
+category = "fix"
+text = "レガシーエンジンの長時間実行の原因を制限"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4760"
+
+[[update.package.change_item]]
+category = "fix"
+text = "CJKレガシーエンジンの過剰セグメンテーションを修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4784"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Windows ARM64でのリンクの問題を修正"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4805"
+
+[[update.package.change_item]]
+category = "default-change"
+text = "ページのシーム検索をデフォルトで制限しないように変更"
+ref = "https://github.com/tesseract-ocr/tesseract/pull/4804"
+
+[[update.package]]
+name = "uv"
+old = "0.13.13"
+new = "0.14.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://raw.githubusercontent.com/astral-sh/uv/0.14.0/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "デフォルトでコンテンツアドレスキャッシュを使用するようになった。"
+ref = "https://github.com/astral-sh/uv/pull/23819"
+
+[[update.package.change_item]]
+category = "security"
+text = "macOSおよびWindowsでデフォルトでシステム証明書を使用するようになった。"
+ref = "https://github.com/astral-sh/uv/pull/23655"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "パッケージインデックスのダウンロードサイズ制限を強制するようになった。"
+ref = "https://github.com/astral-sh/uv/pull/23972"
+
+[[update.package.change_item]]
+category = "breaking"
+text = "`uv pip`でビルドポリシー環境変数を尊重するようになった。"
+ref = "https://github.com/astral-sh/uv/pull/23794"
+
+[[update.package]]
+name = "zsh"
+old = "5.9.2"
+new = "5.9.3"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/zsh-users/zsh/blob/master/ChangeLog"
+
+[[update.package.change_item]]
+category = "fix"
+text = "いくつかのバグ修正が行われました。"
+ref = "https://github.com/zsh-users/zsh/releases/tag/5.9.3"
+
+[[update.package]]
+name = "claude"
+old = "19.56994.1,2725f49e33ce3f892f8eaae5d66e86c1209260b5"
+new = "20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://claude.com/changelog"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい機能として、ユーザーがカスタムプロンプトを作成できるようになりました。"
+ref = "https://claude.com/changelog"
+
+[[update.package.change_item]]
+category = "fix"
+text = "バグ修正により、特定の条件下での応答の遅延が改善されました。"
+ref = "https://claude.com/changelog"
+
+[[update.package.change_item]]
+category = "default-change"
+text = "デフォルトの応答スタイルがより自然な会話形式に変更されました。"
+ref = "https://claude.com/changelog"
+
+[[update.package]]
+name = "iterm2"
+old = "3.7.10"
+new = "3.7.11"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://iterm2.com/downloads.html"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しい設定ウィンドウが追加され、サイドバーでページを一覧表示し、設定を検索できるようになった。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "ウィンドウの配置機能が追加され、現在の画面上のウィンドウを同じサイズにして重ねて配置できるようになった。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "複数の選択したタブを一度に移動できる機能が追加された。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip"
+
+[[update.package.change_item]]
+category = "feature"
+text = "DevanagariやBengaliなどのスクリプトを自然な幅で描画する実験的オプションが追加された。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip"
+
+[[update.package.change_item]]
+category = "fix"
+text = "tmuxでのペイン切り替えが速くなり、色を頻繁に変更するプログラムの出力が遅くならなくなった。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip"
+
+[[update.package.change_item]]
+category = "fix"
+text = "Pythonスクリプトがタブバーの幅を設定した場合、既存のウィンドウもその幅を使用するようになった。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip"
+
+[[update.package.change_item]]
+category = "fix"
+text = "kittyグラフィックスプロトコルがPNGファイルのみを読み込むように制限された。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip"
+
+[[update.package.change_item]]
+category = "fix"
+text = "多くのタブを持つウィンドウがタブタイトルの変更に対してCPU使用率を大幅に削減するようになった。"
+ref = "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip"
+
+[[update.package]]
+name = "xquartz"
+old = "2.8.7"
+new = "2.8.8"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://www.xquartz.org/releases/index.html"
+
+[[update.package.change_item]]
+category = "fix"
+text = "XQuartz 2.8.8 では、いくつかのバグ修正が行われました。"
+ref = "https://www.xquartz.org/releases/XQuartz-2.8.8.html"
