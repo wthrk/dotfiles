@@ -2520,3 +2520,15 @@ notes_url = "https://www.xquartz.org/releases/index.html"
 category = "fix"
 text = "XQuartz 2.8.8 では、いくつかのバグ修正が行われました。"
 ref = "https://www.xquartz.org/releases/XQuartz-2.8.8.html"
+
+[[update]]
+at = "2026-12-28T18:24:40Z"
+state_old = "6bcf49f781aff96be543dfd49ab26eaf2fa50c43764d351607564c06870b4511"
+state_new = "a245108bf8a2728796f3f9c60a49207cf566a5889fba99a259ba66e46d0f7c30"
+cursor_old = "046619d4ba6dfc9c36932be3ddb908129b619632"
+nixpkgs_old = "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0"
+nixpkgs_new = "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0"
+reference = "darwinConfigurations.ci-ref"
+severity = "none"
+overall = "0アプリ更新"
+package = []
