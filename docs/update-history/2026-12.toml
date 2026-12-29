@@ -2532,3 +2532,32 @@ reference = "darwinConfigurations.ci-ref"
 severity = "none"
 overall = "0アプリ更新"
 package = []
+
+[[update]]
+at = "2026-12-29T18:23:25Z"
+state_old = "a245108bf8a2728796f3f9c60a49207cf566a5889fba99a259ba66e46d0f7c30"
+state_new = "07b2d59c3d9e030302f9704afea4ce6da0e35cf99b45694c8fdd9ae44644261f"
+cursor_old = "ef9e45f4d0909df1aea9b05b93d1c1e8b9e1ae4d"
+nixpkgs_old = "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0"
+nixpkgs_new = "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0"
+reference = "darwinConfigurations.ci-ref"
+severity = "none"
+overall = "2アプリ更新"
+
+[[update.package]]
+name = "antigravity-cli"
+old = "1.6.4,4620199824064512"
+new = "1.6.5,6320729260687360"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "chatgpt"
+old = "26.1218.51550"
+new = "26.1218.102019"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
