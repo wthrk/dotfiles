@@ -2561,3 +2561,124 @@ change = "upgraded"
 declared = true
 source = "brew"
 change_item = []
+
+[[update]]
+at = "2026-12-30T18:22:35Z"
+state_old = "07b2d59c3d9e030302f9704afea4ce6da0e35cf99b45694c8fdd9ae44644261f"
+state_new = "b0144e287535eaa9daafd7737ea0d80b61268be64e1198d93e026d8a16a93ee6"
+cursor_old = "baef5d663c31c321c7357bf60fea618f3aaeafc5"
+nixpkgs_old = "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0"
+nixpkgs_new = "c844c734907996d0ba3628f9b4815934b41e6248"
+reference = "darwinConfigurations.ci-ref"
+severity = "major"
+overall = "5アプリ更新: 🗑️1 🔧1 ✨4 🐛7"
+
+[[update.package]]
+name = "atuin"
+old = "18.28.0"
+new = "18.29.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/atuinsh/atuin/blob/main/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "feature"
+text = "新しいコマンド 'atuin search' を追加しました。"
+ref = "https://github.com/atuinsh/atuin/releases/tag/v18.29.0"
+
+[[update.package.change_item]]
+category = "fix"
+text = "バグ修正: 'atuin add' コマンドが正しく動作しない問題を修正しました。"
+ref = "https://github.com/atuinsh/atuin/releases/tag/v18.29.0"
+
+[[update.package.change_item]]
+category = "deprecation"
+text = "古いオプション '--legacy' は非推奨となり、次のメジャーリリースで削除される予定です。"
+ref = "https://github.com/atuinsh/atuin/releases/tag/v18.29.0"
+
+[[update.package]]
+name = "fzf"
+old = "0.76.0"
+new = "0.77.0"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://raw.githubusercontent.com/junegunn/fzf/refs/tags/v0.77.0/CHANGELOG.md"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`--preview2`オプションを追加し、2つのプレビューコマンドを同時に実行可能に"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package.change_item]]
+category = "feature"
+text = "`restore-excluded`オプションを追加し、除外されたアイテムを復元可能に"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`SHIFT-DELETE`が誤った履歴エントリを削除する問題を修正"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "`reload`が新しい入力が到着中に不完全なリストを表示する問題を修正"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "ANSIカラーがリロード後に前の入力から持ち越される問題を修正"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "プレビューウィンドウのスクロールインジケータが不適切に表示される問題を修正"
+ref = "https://github.com/junegunn/fzf/releases"
+
+[[update.package]]
+name = "prettier"
+old = "3.10.1"
+new = "3.10.3"
+change = "upgraded"
+declared = true
+source = "nix"
+notes_url = "https://github.com/prettier/prettier/releases"
+
+[[update.package.change_item]]
+category = "fix"
+text = "無視されたエクスポート宣言の後に余分なセミコロンを修正"
+ref = "https://github.com/prettier/prettier/pull/20716"
+
+[[update.package.change_item]]
+category = "fix"
+text = "無視されたクラスプロパティの後に欠落したセミコロンを修正"
+ref = "https://github.com/prettier/prettier/pull/20557"
+
+[[update.package.change_item]]
+category = "feature"
+text = "Flowで確定的な代入主張をサポート"
+ref = "https://github.com/prettier/prettier/pull/20657"
+
+[[update.package]]
+name = "antigravity-cli"
+old = "1.6.5,6320729260687360"
+new = "1.6.6,5246849309868032"
+change = "upgraded"
+declared = true
+source = "brew"
+change_item = []
+
+[[update.package]]
+name = "claude"
+old = "20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4"
+new = "20.10192.1,b81958af7ad0348194b33c2aca8125a96c00cdf9"
+change = "upgraded"
+declared = true
+source = "brew"
+notes_url = "https://claude.com/changelog/structured-outputs-v2"
+
+[[update.package.change_item]]
+category = "default-change"
+text = "構造化出力がもはやスキーマ一致を保証しないようになった。"
+ref = "https://claude.com/changelog/structured-outputs-v2"
