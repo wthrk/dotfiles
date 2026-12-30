@@ -21,9 +21,9 @@ origin = "none"
 discovered_at = "2026-12-29T18:23:25Z"
 
 ["brew/claude"]
-source = "https://claude.com/changelog"
+source = "https://claude.com/changelog/structured-outputs-v2"
 origin = "ai-discovered"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-30T18:22:35Z"
 
 ["brew/claude-code@latest"]
 source = "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
@@ -235,7 +235,7 @@ discovered_at = "2026-08-18T18:19:40Z"
 
 ["nix/fzf"]
 origin = "none"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-30T18:22:35Z"
 
 ["nix/gh"]
 origin = "none"
@@ -347,7 +347,7 @@ discovered_at = "2026-12-23T06:39:45Z"
 
 ["nix/prettier"]
 origin = "none"
-discovered_at = "2026-12-23T06:39:45Z"
+discovered_at = "2026-12-30T18:22:35Z"
 
 ["nix/pyright"]
 origin = "none"
